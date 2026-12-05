@@ -25,7 +25,7 @@
         "symfony/flex": "^2",
         "symfony/form": "7.3.*",
         "symfony/framework-bundle": "7.3.*",
-        "symfony/http-client": "7.3.*",
+        "symfony/http-client": "7.4.*",
         "symfony/intl": "7.3.*",
         "symfony/mailer": "7.4.*",
         "symfony/mime": "7.4.*",
